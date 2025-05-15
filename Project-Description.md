@@ -20,11 +20,9 @@ Defects are to be expected during mass production. However, frequent defects can
 
 Sample warning messages:
 
-**_Alert:_** _In the past 3 days of production, 15% of samples are 2cm too wide on average._ **_Suggested fix:_** _Recalibrate laser cutter._
+**_Alert:_** _In the past 3 days of production, 15% of samples are 2cm too wide on average._  **_Suggested fix:_** _Recalibrate laser cutter._
 
-**_Alert:_** _Samples dropping below acceptable mass._
-
-**_Suggested fix:_** _Refill resin dispenser tank._
+**_Alert:_** _Samples dropping below acceptable mass._  **_Suggested fix:_** _Refill resin dispenser tank._
 
 |     | **Production Equipment** | **Fix** |
 | --- | --- | --- |
