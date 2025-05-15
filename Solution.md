@@ -76,9 +76,11 @@ IBEACON_RSSI) /\* Calibrated RSSI @ 1m \*/
 
 A trigger function will be used to alert the user when either defects become too large or too many small defects occur.
 
-Where and are constant coefficients, is are the percentage of products which are defective, and D is the average magnitude of the defects.
+A = aP + bD
 
-With being set to a desired value, when A > T, the function will trigger a maintenance warning for a specific machine. This way, both large defects and frequent defects will trigger a warning.
+Where a and b are constant coefficients, is are the percentage of products which are defective, and D is the average magnitude of the defects.
+
+With T being set to a desired value, when A > T, the function will trigger a maintenance warning for a specific machine. This way, both large defects and frequent defects will trigger a warning.
 
 ## DIKW
 
