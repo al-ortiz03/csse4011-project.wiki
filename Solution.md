@@ -7,6 +7,13 @@ The system will consist of a sensor node, a base node, and a PC/dashboard node. 
 | Base Node | Disco-L475-IOT01A |
 | Dashboard | TagoIO |
 
+Block Diagram
+<img width="413" alt="image" src="https://github.com/user-attachments/assets/6e38a748-f16c-4a03-809b-a09fda641d92" />
+
+Code Flowchart
+<img width="491" alt="image" src="https://github.com/user-attachments/assets/bea4129d-154f-4fb5-9ae1-479c1341f978" />
+
+
 ## Sensor Integration & Wireless Network
 
 ### Sensor Node to Base Node: iBeacon Packet over BTLE
