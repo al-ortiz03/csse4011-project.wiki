@@ -8,9 +8,9 @@ Sensors will be used to categorise objects into one of three categories: product
 
 |     | **Product one** | **Product two** |
 | --- | --- | --- |
-| **Length** | 10cm 1cm | 15cm |
+| **Length** | 10cm +/- 1cm | 15cm |
 | **Width** | 20cm | 30cm |
-| **Mass** | 3kg 0.25kg | 5kg |
+| **Mass** | 3kg +/- 0.25kg | 5kg |
 | **Colour** | White | Black |
 
 
