@@ -86,13 +86,9 @@ With T being set to a desired value, when A > T, the function will trigger a mai
 
 **Operating scenario: measuring production line attributes to ensue defects are minimised and maintenance performed on time.**
 
-W: Pre-emptive suggestion of maintenance based on trends
 
-K: Products attributes over time and suggested maintenance
+<img width="711" alt="Screenshot 2025-05-15 at 12 03 40 pm" src="https://github.com/user-attachments/assets/5b85f6d1-ac5c-44f6-b96f-f5dd400a358a" />
 
-D: Raw Data from sensors. Mass, dimensions, colour, timestamp,
-
-I: Dimensions of products and attribute tolerances
 
 ## Equipment
 
