@@ -31,3 +31,19 @@ Sample warning messages:
 | **L/W** | Laser Cutter | Recalibrate |
 | **Mass** | Resin dispenser | Refill / Top up |
 | **Colour** | Spray painter | Replace canister |
+
+
+## Requirements & Deliverables
+
+**Design Task 1**
+
+1. Detect the sample length and width reliably within a 1cm tolerance.
+2. Detect the sample mass reliably within a 0.25kg tolerance.
+3. Detect the sample colour reliably.
+4. Categorise the product as product 1, 2 or defective reliably.
+
+**Design Task 2**
+
+1. Keep a log of each measured sample’s attributes in a secure manner.
+2. Monitor production line data and display in a readable, user-friendly manner.
+3. Process data to recognise recurring product defects and use an algorithm to predict faulty production equipment.
